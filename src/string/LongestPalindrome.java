@@ -56,7 +56,7 @@ public class LongestPalindrome {
     * @return
     *        返回最长回文字符串
     * */
-    public static String Manacher(String s){
+    public static String manacher(String s){
         if(s.length() < 2){
             return s;
         }
