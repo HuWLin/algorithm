@@ -20,7 +20,7 @@ public class Test {
     * 各种排序测试对比
     * */
     public static void testSort(){
-        final int testLen = 50000;
+        final int testLen = 100000;
         ArraySort sort = new ArraySort();
         Random r = new Random();
         int[] bubble = new int[testLen];
