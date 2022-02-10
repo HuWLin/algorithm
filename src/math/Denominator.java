@@ -9,6 +9,7 @@ import java.util.List;
  * 判断分数是否是最简
  * 力扣1447. 最简分数
  * 给你一个整数 n ，请你返回所有 0 到 1 之间（不包括 0 和 1）满足分母小于等于  n 的 最简 分数 。分数可以以 任意 顺序返回。
+ * @author HuWLin
  * */
 public class Denominator {
     /*
