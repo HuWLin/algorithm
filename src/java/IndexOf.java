@@ -1,4 +1,4 @@
-package string;
+package java;
 
 /**
  * 这个类时一个模拟indexOf功能
