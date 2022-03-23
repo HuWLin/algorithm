@@ -68,6 +68,14 @@
 
 ### 2、SameRoot（查找一棵树是否是另一棵树的子树）
 
+### 3、Trie（字典树/前缀树）
+
+![](D:\www\gitee\algorithm\images\trietrie.png)
+
+### 4、DiffrentTrie
+
+![](D:\www\gitee\algorithm\images\trie.png)
+
 
 
 ## 五、递归
